@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StudyMate AI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #3f51b5;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    textarea {
+      width: 100%;
+      height: 100px;
+      margin-top: 0.5rem;
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      resize: vertical;
+      font-size: 1rem;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background-color: #3f51b5;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #303f9f;
+    }
+
+    .response {
+      margin-top: 2rem;
+      padding: 1rem;
+      background-color: #e8f0fe;
+      border-left: 4px solid #3f51b5;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📚 StudyMate AI</h1>
+    <p>Your smart study assistant</p>
+  </header>
+
+  <div class="container">
+    <label for="question">Enter your question:</label>
+    <textarea id="question" placeholder="e.g. Explain Newton's First Law..."></textarea>
+    <button onclick="askAI()">Ask AI</button>
+
+    <div class="response" id="responseArea" style="display: none;">
+      <strong>AI Response:</strong>
+      <p id="aiResponse"></p>
+    </div>
+  </div>
+
+  <script>
+    async function askAI() {
+      const question = document.getElementById('question').value.trim();
+      const responseAr
